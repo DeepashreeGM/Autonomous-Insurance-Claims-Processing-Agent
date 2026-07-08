@@ -1,0 +1,23 @@
+{
+    "extractedFields": {
+        "Policy Number": "POL123456",
+        "Policyholder Name": "John Smith",
+        "Effective Dates": "01-01-2026 to 31-12-2026",
+        "Date": "s: 01-01-2026 to 31-12-2026",
+        "Time": "10:30 AM",
+        "Location": "Bangalore",
+        "Description": "Minor accident while parking the vehicle.",
+        "Claimant": "John Smith",
+        "Third Parties": "Ravi Kumar",
+        "Contact Details": "9876543210",
+        "Asset Type": "Car",
+        "Asset ID": "KA01AB1234",
+        "Estimated Damage": 18000,
+        "Claim Type": "Vehicle",
+        "Attachments": "Photos, Driving License",
+        "Initial Estimate": "18000"
+    },
+    "missingFields": [],
+    "recommendedRoute": "Fast-track",
+    "reasoning": "Estimated damage is below \u20b925,000."
+}
