@@ -4,8 +4,6 @@
 
 The Autonomous Insurance Claims Processing Agent is a lightweight Python application developed to automate the initial processing of First Notice of Loss (FNOL) documents. The application extracts important claim details from PDF or TXT files, validates mandatory information, classifies the claim based on predefined business rules, and generates the result in JSON format.
 
-This project was developed as part of the Dhee Coding Lab placement assessment.
-
 ---
 
 ## Features
